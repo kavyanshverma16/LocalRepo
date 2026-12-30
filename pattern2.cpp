@@ -1,30 +1,33 @@
 #include <bits/stdc++.h>
 using namespace std;
- 
+
 class Solution {
 public:
-    // Prints n rows with n stars in each row.
-    void pattern1(int n) {
-        // Repeat once for each row.
+    // Function to print pattern2
+    static void pattern2(int n) {
+
+        // Outer loop which will loop for the rows.
         for (int i = 0; i < n; i++) {
-            // Print n stars on the current row.
+
+            // Inner loop which loops for the columns.
             for (int j = 0; j <= i; j++) {
                 cout << "*";
             }
- 
-            // Move to the next line after the row is complete.
+
+            /* As soon as stars for each iteration are printed,
+               move to the next row and give a line break. */
             cout << endl;
         }
     }
 };
- 
-// Driver code: prints the pattern for the given size.
+
+// Driver code
 int main() {
-    int N = 4;
- 
-    // Create an instance of the Solution class.
+    int N = 5;
+
+    // Create an instance of Solution class
     Solution sol;
-    sol.pattern1(N);
- 
+    sol.pattern2(N);
+
     return 0;
 }
